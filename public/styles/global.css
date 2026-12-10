@@ -1,8 +1,8 @@
 /* FranchiseVista shared styles, extracted from the design canvas. Asset paths are relative to this file. */
 
-:root{--navy:#0B1B43;--green:#2F9E27;--green-hi:#3EC132;--pale:#E7F6E4;--bg:#F6F8FB;--soft:#E8EEF6;--card:#FCFDFE;--line:#D6DFEC;--text:#3B4A63;--panel:#123A72;--muted:#4F5F7A;--err:#B3261E;--wa:#0A7C42}
+:root{--navy:#011B43;--green:#247B01;--green-hi:#4B922E;--pale:#E9F1E5;--bg:#F6F8FB;--soft:#E8EEF6;--card:#FCFDFE;--line:#D6DFEC;--text:#3B4A63;--panel:#2E4464;--muted:#4F5F7A;--err:#B3261E;--wa:#0A7C42}
 *{box-sizing:border-box}
-html,body{margin:0;background:#0B2D5B}
+html,body{margin:0;background:#011B43}
 body{font-family:'Montserrat',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:16px;line-height:1.65;color:#3B4A63;-webkit-font-smoothing:antialiased}
 .page{background:var(--bg);overflow-x:clip}
 h1,h2,h3,h4{margin:0;color:var(--navy);font-weight:700;line-height:1.2;letter-spacing:-.01em;text-wrap:balance}
@@ -31,19 +31,19 @@ img{display:block;max-width:100%;height:auto}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
 /* ---------- navigation ---------- */
-.nav{position:sticky;top:0;z-index:50;background:var(--navy);border-bottom:1px solid rgba(255,255,255,.1)}
+.nav{position:sticky;top:0;z-index:50;background:var(--card);border-bottom:1px solid var(--line)}
 .nav-in{display:flex;align-items:center;gap:28px;height:76px}
 .nav-logo{display:flex;align-items:center;border-radius:8px}
-.nav-logo img{height:54px;width:auto}
+.nav-logo img{height:48px;width:auto}
 .nav-links{display:flex;align-items:center;gap:2px;margin-left:auto}
-.nav-links a{color:#fff;text-decoration:none;font-weight:600;font-size:15px;min-height:44px;padding:0 14px;display:inline-flex;align-items:center;border-radius:10px;transition:background .15s,color .15s}
-.nav-links a:hover,.nav-links a.is-hover{background:rgba(255,255,255,.12)}
+.nav-links a{color:var(--navy);text-decoration:none;font-weight:600;font-size:15px;min-height:44px;padding:0 14px;display:inline-flex;align-items:center;border-radius:10px;transition:background .15s,color .15s}
+.nav-links a:hover,.nav-links a.is-hover{background:var(--soft)}
 .nav-links a[aria-current=page]{color:var(--green)}
 .nav .btn{margin-left:10px;min-height:44px;padding:0 22px;font-size:15px}
-.burger{display:none;margin-left:auto;width:48px;height:48px;border-radius:12px;border:1.5px solid rgba(255,255,255,.4);background:transparent;color:#fff;cursor:pointer;align-items:center;justify-content:center}
-.burger:hover{background:rgba(255,255,255,.12)}
-.nav-menu{display:none;background:var(--navy);border-top:1px solid rgba(255,255,255,.1);padding:12px 20px 24px}
-.nav-menu a.m{display:flex;align-items:center;min-height:52px;color:#fff;font-weight:600;font-size:17px;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.1)}
+.burger{display:none;margin-left:auto;width:48px;height:48px;border-radius:12px;border:1.5px solid var(--line);background:transparent;color:var(--navy);cursor:pointer;align-items:center;justify-content:center}
+.burger:hover{background:var(--soft)}
+.nav-menu{display:none;background:var(--card);border-top:1px solid var(--line);padding:12px 20px 24px}
+.nav-menu a.m{display:flex;align-items:center;min-height:52px;color:var(--navy);font-weight:600;font-size:17px;text-decoration:none;border-bottom:1px solid var(--line)}
 .nav-menu a.m[aria-current=page]{color:var(--green)}
 .nav-menu .btn{margin-top:18px;width:100%}
 
@@ -146,7 +146,7 @@ img{display:block;max-width:100%;height:auto}
 /* footer */
 .foot{background:var(--navy);color:#C9D6EA;padding:72px 0 0;font-size:15px}
 .foot-grid{display:grid;grid-template-columns:1.3fr .8fr 1.2fr 1.1fr;gap:40px}
-.foot img{height:60px;width:auto;margin-left:-8px}
+.foot img{height:88px;width:88px;align-self:flex-start}
 .foot h2{font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--green);margin-bottom:16px}
 .foot ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px}
 .foot a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:36px}
