@@ -1,0 +1,298 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Icon from '../components/Icon.astro';
+const base = import.meta.env.BASE_URL;
+
+const checks = [
+  { what: 'Investment capacity', confirm: 'Covers stock purchase, security deposit, working capital' },
+  { what: 'Source of funds', confirm: 'Own funds or financing; ready to commit' },
+  { what: 'Location and space', confirm: 'City, warehouse access, territory-criteria fit' },
+  { what: 'Operating intent', confirm: 'Owner-operated or team-run distribution' },
+  { what: 'Business background', confirm: 'Relevant trading or business experience' },
+  { what: 'Start timeline', confirm: 'Can sign and start stocking in your launch window' },
+];
+
+const needs = [
+  { name: 'Approved offer sheet', icon: 'document', desc: 'Investment, territory, margins and what you will fund.' },
+  { name: 'Margin structure', icon: 'wallet', desc: 'A pricing and margin model you will stand behind.' },
+  { name: 'Territory map', icon: 'map', desc: 'Cities and regions open for distribution.' },
+  { name: 'Support commitments', icon: 'shield', desc: 'Training, marketing or logistics support.' },
+  { name: 'Brand collateral', icon: 'layers', desc: 'Logo, photos, product details and brand story.' },
+  { name: 'Named decision-maker', icon: 'users', desc: 'One contact who hosts visits and approves terms fast.' },
+];
+
+const models = [
+  { name: 'Success fee only', desc: 'You pay when a distributor signs and the agreement is confirmed.' },
+  { name: 'Retainer plus success fee', desc: 'A monthly retainer covers lead generation and qualification, with a reduced fee at signing.' },
+  { name: 'Exclusive territory partnership', desc: 'We act as your distribution-development partner in agreed regions, with a minimum number of signings.' },
+];
+---
+<Layout
+  title="Distributor Growth and Dealer Recruitment for Brands | Distributor Vista"
+  description="We generate, qualify and close distributors for your brand, inside your terms. A small token per lead and a success fee only when a distributor agreement is signed."
+  currentPage="for-brands"
+>
+
+<section class="hero hero-sub on-dark" aria-labelledby="h1">
+  <div class="wrap">
+    <div class="hero-in">
+      <span class="eyebrow">For brands</span>
+      <h1 id="h1">Turn enquiries into signed distributor agreements.</h1>
+      <p class="lead">We generate, qualify and close distributors for your brand, inside your terms.</p>
+      <div class="btn-row">
+        <a class="btn btn-green" href="#partner">Partner with us</a>
+        <a class="btn btn-ghost" href="#fees">See how fees work</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="prob-h">
+  <div class="wrap">
+    <div class="split">
+      <div class="stack" style="gap:18px">
+        <span class="eyebrow">The challenge</span>
+        <h2 id="prob-h">Growth stalls between enquiry and signed agreement.</h2>
+        <p class="lead">Most brands can attract enquiries. Fewer can follow up, qualify and close them consistently.</p>
+      </div>
+      <div class="stack" style="gap:16px">
+        <div class="card" style="display:flex;gap:16px;align-items:center">
+          <span class="tick"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#0B1B43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          <p style="font-weight:600;color:#0B1B43">Enquiries arrive, but few have the capital, reach and intent to distribute your brand.</p>
+        </div>
+        <div class="card" style="display:flex;gap:16px;align-items:center">
+          <span class="tick"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#0B1B43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          <p style="font-weight:600;color:#0B1B43">Leads cool while your team juggles sales operations, supply and support.</p>
+        </div>
+        <div class="card" style="display:flex;gap:16px;align-items:center">
+          <span class="tick"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#0B1B43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          <p style="font-weight:600;color:#0B1B43">Terms, agreements and payments need a dedicated, experienced closer.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec bg-soft" aria-labelledby="what-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">What we do</span>
+      <h2 id="what-h">We generate, qualify and close.</h2>
+      <p class="lead">One team takes a distributor lead from first interest to signed agreement.</p>
+    </div>
+    <div class="grid g3">
+      <div class="card stack" style="gap:16px">
+        <Icon name="megaphone" />
+        <h3>Generate</h3>
+        <p>Brand-specific landing pages, sector listings and targeted campaigns bring distributor enquiries to your brand.</p>
+      </div>
+      <div class="card stack" style="gap:16px">
+        <Icon name="checklist" />
+        <h3>Qualify</h3>
+        <p>Every enquiry is called, scored and checked for funds, location and intent before you see it.</p>
+      </div>
+      <div class="card stack" style="gap:16px">
+        <Icon name="sign" />
+        <h3>Close</h3>
+        <p>We present your proposal, arrange calls and visits with your team, negotiate within your terms and take each deal to signature.</p>
+      </div>
+    </div>
+    <div class="card" style="margin-top:24px;padding:32px">
+      <div class="split" style="gap:32px;align-items:center">
+        <div class="stack" style="gap:10px">
+          <h3 style="font-size:24px">What you keep control of</h3>
+          <p>You approve the offer and set negotiation limits. We work inside them.</p>
+        </div>
+        <ul class="checks two">
+          <li><span class="tick"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#0B1B43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span>Approve the offer, pricing and territory</span></li>
+          <li><span class="tick"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#0B1B43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span>Set negotiation limits in advance</span></li>
+          <li><span class="tick"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#0B1B43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span>Host the brand-team meeting and visit</span></li>
+          <li><span class="tick"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#0B1B43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span>Sign every distributor agreement</span></li>
+          <li><span class="tick"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#0B1B43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span>Receive distributor payments directly</span></li>
+          <li><span class="tick"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#0B1B43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span>Take over at onboarding</span></li>
+        </ul>
+      </div>
+      <p class="note" style="margin-top:20px">Meanwhile, we present your proposal and margin structure, answer distributor questions, arrange calls and visits with your team, negotiate within the limits you set, coordinate agreement drafts and signing, and track distributor payments.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="qual-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Qualification</span>
+      <h2 id="qual-h">Only qualified candidates reach you.</h2>
+    </div>
+    <div class="split split-r">
+      <table class="ds-table" aria-label="Qualification checks">
+        <thead><tr><th>What we check</th><th>What we confirm</th></tr></thead>
+        <tbody>
+          {checks.map((c) => (
+            <tr><td style="font-weight:600;color:#0B1B43">{c.what}</td><td>{c.confirm}</td></tr>
+          ))}
+        </tbody>
+      </table>
+      <div class="card" style="padding:28px">
+        <h3 style="margin-bottom:16px">What you receive</h3>
+        <ul class="checks">
+          <li><span class="tick"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#0B1B43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span>Candidate profile</span></li>
+          <li><span class="tick"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#0B1B43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span>Funding status</span></li>
+          <li><span class="tick"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#0B1B43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span>Preferred location</span></li>
+          <li><span class="tick"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#0B1B43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span>Call notes and objections</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec bg-soft" aria-labelledby="prot-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Lead protection</span>
+      <h2 id="prot-h">Protecting the leads we generate.</h2>
+      <p class="lead">Leads are registered the moment we share them, so credit is always clear.</p>
+    </div>
+    <div class="tl">
+      <div class="tl-i"><span class="tl-tag">At sharing</span><h3>Registered at sharing</h3><p>Every lead is time-stamped in a shared lead register the moment it reaches you.</p></div>
+      <div class="tl-i"><span class="tl-tag">Within an agreed window</span><h3>Checked against your records</h3><p>You flag any lead already in your own pipeline; all others are credited to Distributor Vista.</p></div>
+      <div class="tl-i"><span class="tl-tag">Agreed period</span><h3>Protected</h3><p>Credited leads stay protected for the agreed period, whichever channel they later use to contact you.</p></div>
+      <div class="tl-i"><span class="tl-tag">On evidence</span><h3>Disputes settled</h3><p>Source, first-contact date and enquiry history in the register decide who is credited.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="fees" aria-labelledby="fees-h">
+  <div class="wrap">
+    <div class="split split-r" style="align-items:center">
+      <div class="stack" style="gap:22px">
+        <span class="eyebrow">Simple fees</span>
+        <h2 id="fees-h">A token per lead, credited at signing.</h2>
+        <p>Each valid lead shared carries a small token, agreed per brand. The token is the only cost while the distributor speaks to your team and visits.</p>
+        <p>The success fee is invoiced less all tokens paid across your leads to date:</p>
+        <div class="card token" style="padding:20px 24px">
+          <Icon name="wallet" size={48} />
+          <div>
+            <b style="font-size:17px;line-height:1.4">Success fee − tokens paid to date = amount payable at signing</b>
+          </div>
+        </div>
+        <p class="note">Tokens are payable when a lead is shared and are non-refundable. If the distributor payment is received in parts, the success fee is paid in the same proportion and tokens are credited against the first instalment. Amounts are agreed per brand.</p>
+      </div>
+      <div class="grid g2" style="gap:16px">
+        <div class="card stack" style="gap:10px">
+          <Icon name="megaphone" size={48} />
+          <h3>Lead shared</h3>
+          <p>Each valid lead shared carries a small token, agreed per brand.</p>
+        </div>
+        <div class="card stack" style="gap:10px">
+          <Icon name="chat" size={48} />
+          <h3>Calls and visit</h3>
+          <p>The token is the only cost while the distributor speaks to your team and visits.</p>
+        </div>
+        <div class="card stack" style="gap:10px;grid-column:1 / -1">
+          <Icon name="sign" size={48} />
+          <h3>Agreement signed</h3>
+          <p>The success fee is invoiced less all tokens paid across your leads to date.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec bg-soft" aria-labelledby="models-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Engagement models</span>
+      <h2 id="models-h">Three ways to work together.</h2>
+    </div>
+    <div class="grid g3">
+      {models.map((m) => (
+        <article class="card stack" style="gap:10px">
+          <h3>{m.name}</h3>
+          <p>{m.desc}</p>
+          <p class="note">Amounts agreed per brand</p>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="rep-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Transparency</span>
+      <h2 id="rep-h">Clear reporting and brand-safe selling.</h2>
+    </div>
+    <div class="grid g2">
+      <div class="card stack" style="gap:14px">
+        <Icon name="chart" />
+        <h3>Weekly dashboard, monthly review</h3>
+        <p>Leads received, qualified leads, brand calls held, visits completed, negotiations in progress and agreements signed.</p>
+      </div>
+      <div class="card stack" style="gap:14px">
+        <Icon name="eye" />
+        <h3>How we protect your brand</h3>
+        <ul class="checks">
+          <li><span class="tick"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#0B1B43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span>Only brand-approved figures appear in proposals</span></li>
+          <li><span class="tick"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#0B1B43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span>No income or return guarantees unless you approve them</span></li>
+          <li><span class="tick"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#0B1B43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span>Distributor details shared only with you, with consent</span></li>
+          <li><span class="tick"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#0B1B43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span>A territory register stops duplicate offers</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec bg-soft" aria-labelledby="need-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Getting started</span>
+      <h2 id="need-h">What we need from you, and how we launch.</h2>
+    </div>
+    <div class="grid g3" style="margin-bottom:56px">
+      {needs.map((n) => (
+        <div class="card stack" style="gap:12px">
+          <Icon name={n.icon} size={56} />
+          <h3>{n.name}</h3>
+          <p>{n.desc}</p>
+        </div>
+      ))}
+    </div>
+    <div class="tl">
+      <div class="tl-i"><span class="tl-tag">Week 1</span><h3>Kick-off and sign-off</h3><p>Confirm the offer, territory, negotiation limits and agreement.</p></div>
+      <div class="tl-i"><span class="tl-tag">Weeks 1–2</span><h3>Build</h3><p>Landing page, proposal deck, enquiry form and tracking go live.</p></div>
+      <div class="tl-i"><span class="tl-tag">Week 3</span><h3>Launch</h3><p>Campaigns start, enquiries flow in and qualification calls begin.</p></div>
+      <div class="tl-i"><span class="tl-tag">Week 4 onward</span><h3>Close</h3><p>First proposals, negotiations and a weekly review with your team.</p></div>
+    </div>
+    <p class="note" style="margin-top:20px">Indicative timeline, confirmed at kick-off.</p>
+  </div>
+</section>
+
+<section class="sec" id="partner" aria-labelledby="form-h">
+  <div class="wrap">
+    <div class="split split-r" style="align-items:center">
+      <div class="stack" style="gap:18px">
+        <span class="eyebrow">Partner with us</span>
+        <h2 id="form-h">Let's grow your distributor network.</h2>
+        <p class="lead">Message us on WhatsApp with a few details about your brand, and we will plan your launch from there.</p>
+        <p class="cta-meta">
+          <a href="tel:+919667395421">+91 96673 95421</a>
+          <a href="mailto:distributorvista@growthoriginator.in">distributorvista@growthoriginator.in</a>
+        </p>
+        <p class="note">Manoj, Manager — Brand Partnerships</p>
+      </div>
+      <div class="card formcard" style="text-align:center">
+        <h2 style="margin-bottom:10px">Partner with us</h2>
+        <p class="note" style="margin-bottom:24px">No forms — message us directly and a member of our team will reply.</p>
+        <a class="btn btn-wa btn-block" href="https://wa.me/919667395421" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" style="margin-right:8px">
+            <path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/>
+            <path d="M9 8c-.4 3.4 3.6 7.4 7 7l1-1.6-2.2-1.2-1 .9c-1-.4-2-1.4-2.4-2.4l.9-1L10.2 7z" fill="#fff"/>
+          </svg>
+          WhatsApp +91 96673 95421
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</Layout>

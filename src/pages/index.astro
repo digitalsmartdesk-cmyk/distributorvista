@@ -1,0 +1,250 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Icon from '../components/Icon.astro';
+const base = import.meta.env.BASE_URL;
+
+const models = [
+  { name: 'Success fee only', desc: 'You pay when a distributor signs and the agreement is confirmed.' },
+  { name: 'Retainer plus success fee', desc: 'A monthly retainer covers lead generation and qualification, with a reduced fee at signing.' },
+  { name: 'Exclusive territory partnership', desc: 'We act as your distribution-development partner in agreed regions, with a minimum number of signings.' },
+];
+---
+<Layout
+  title="Distributor Vista | Distributor Lead Generation and Deal Closing"
+  description="Distributor Vista finds, qualifies and closes distributors for brands, and helps distributors find the right brand to partner with, across India."
+  currentPage="home"
+>
+
+<section class="hero hero-home on-dark" aria-labelledby="h1">
+  <div class="wrap">
+    <div class="hero-in">
+      <span class="eyebrow">Distributor lead generation and deal closing</span>
+      <h1 id="h1">We find, qualify and close distributors for your brand.</h1>
+      <p class="lead">Distributor Vista generates, qualifies and signs distributors on your behalf, so your team only speaks to candidates who are ready to commit.</p>
+      <div class="btn-row">
+        <a class="btn btn-green" href={`${base}for-brands`}>I'm a brand</a>
+        <a class="btn btn-ghost" href={`${base}become-a-distributor`}>I want to become a distributor</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="strip" aria-label="Who we work with">
+  <div class="wrap">
+    <div class="grid g2">
+      <div class="card aud">
+        <div class="aud-top">
+          <Icon name="handshake" />
+          <h2 style="font-size:24px">For brands</h2>
+        </div>
+        <p>Scale your distribution network without building a sales team from scratch. We find, qualify and take each deal to a signed agreement, inside your terms.</p>
+        <a class="tlink" href={`${base}for-brands`}>See how it works for brands <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="card aud">
+        <div class="aud-top">
+          <Icon name="users" />
+          <h2 style="font-size:24px">For distributors</h2>
+        </div>
+        <p>Looking to distribute or stock a brand in your city? Tell us your territory, capacity and interest and we'll match you with brands that fit.</p>
+        <a class="tlink" href={`${base}become-a-distributor`}>Become a distributor <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="challenge-h">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="eyebrow">The challenge</span>
+      <h2 id="challenge-h">Distribution growth stalls between enquiry and signed agreement</h2>
+    </div>
+    <div class="grid g3">
+      <div class="card stack" style="gap:14px">
+        <Icon name="target" />
+        <h3>Too few qualified distributors</h3>
+        <p>Enquiries arrive, but few have the capital, the reach and the intent to distribute your brand.</p>
+      </div>
+      <div class="card stack" style="gap:14px">
+        <Icon name="phone-check" />
+        <h3>Slow, uneven follow-up</h3>
+        <p>Leads cool while your team juggles sales operations, supply and support.</p>
+      </div>
+      <div class="card stack" style="gap:14px">
+        <Icon name="sign" />
+        <h3>Deals lose momentum</h3>
+        <p>Terms, agreements and payments need a dedicated, experienced closer.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec bg-soft" aria-labelledby="what-h">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="eyebrow">What we do</span>
+      <h2 id="what-h">We find, qualify and close distributors on your behalf</h2>
+    </div>
+    <div class="grid g3">
+      <div class="card stack" style="gap:16px">
+        <Icon name="megaphone" />
+        <h3>Generate</h3>
+        <p>Brand-specific landing pages, sector listings and targeted campaigns bring distributor enquiries to your brand.</p>
+      </div>
+      <div class="card stack" style="gap:16px">
+        <Icon name="checklist" />
+        <h3>Qualify</h3>
+        <p>Every enquiry is called, scored and checked for funds, location and intent before you see it.</p>
+      </div>
+      <div class="card stack" style="gap:16px">
+        <Icon name="sign" />
+        <h3>Close</h3>
+        <p>We present your proposal, arrange calls and visits with your team, negotiate within your terms and take each deal to signature.</p>
+      </div>
+    </div>
+    <p class="note" style="margin-top:8px;text-align:center">One accountable partner from first enquiry to signed distributor agreement.</p>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="how-h">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="eyebrow">How it works</span>
+      <h2 id="how-h">Six steps from enquiry to signature</h2>
+      <p class="lead">Distributors rarely commit until they have spoken to your team and seen the business. So we plan for both.</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <span class="step-n" aria-hidden="true">1</span>
+        <Icon name="target" size={64} />
+        <div><h3>Attract</h3><p>Brand pages, campaigns and our partner network bring in distributors.</p></div>
+      </div>
+      <div class="step">
+        <span class="step-n" aria-hidden="true">2</span>
+        <Icon name="checklist" size={64} />
+        <div><h3>Capture and qualify</h3><p>Each enquiry is logged, then called and checked for funds, space and intent.</p></div>
+      </div>
+      <div class="step">
+        <span class="step-n" aria-hidden="true">3</span>
+        <Icon name="presentation" size={64} />
+        <div><h3>Present</h3><p>Qualified candidates receive your proposal, margin structure and support terms.</p></div>
+      </div>
+      <div class="zone">
+        <p class="zone-label">
+          <span class="tick"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#0B1B43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          <span>Where deals close: the distributor meets your team, then visits.</span>
+        </p>
+        <div class="step">
+          <span class="step-n" aria-hidden="true">4</span>
+          <Icon name="chat" size={64} />
+          <div><h3>Brand conversation</h3><p>We set up calls so the distributor hears directly from your team.</p></div>
+        </div>
+        <div class="step">
+          <span class="step-n" aria-hidden="true">5</span>
+          <Icon name="warehouse" size={64} />
+          <div><h3>Warehouse or site visit</h3><p>We schedule and coordinate visits to your warehouse, office or an existing distributor.</p></div>
+        </div>
+      </div>
+      <div class="step">
+        <span class="step-n" aria-hidden="true">6</span>
+        <Icon name="sign" size={64} />
+        <div><h3>Negotiate and sign</h3><p>We take the deal to signature within your terms, then hand over to your onboarding team.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec bg-panel on-dark" aria-labelledby="chan-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Lead generation</span>
+      <h2 id="chan-h">Five ways we reach distributors</h2>
+      <p class="lead">We run several channels together, so no single source carries your pipeline.</p>
+    </div>
+    <div class="grid g5">
+      <div class="chan"><h3>Brand landing page</h3><p>A dedicated page and enquiry form for your brand.</p></div>
+      <div class="chan"><h3>Sector listings</h3><p>Placement on Distributor Vista's category pages.</p></div>
+      <div class="chan"><h3>Targeted campaigns</h3><p>Search and social aimed at your ideal distributor profile.</p></div>
+      <div class="chan"><h3>WhatsApp and call-back</h3><p>One-tap enquiries, each tagged to your brand.</p></div>
+      <div class="chan"><h3>Partner network</h3><p>Distributor seekers and traders who ask us to match them with a brand.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="models-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Engagement models</span>
+      <h2 id="models-h">Three ways to work together</h2>
+      <p class="lead">Amounts are agreed per brand. Every model shares one rule: the success fee falls due only on a signed and confirmed distributor agreement.</p>
+    </div>
+    <div class="grid g3">
+      {models.map((m) => (
+        <article class="card stack" style="gap:10px">
+          <h3>{m.name}</h3>
+          <p>{m.desc}</p>
+          <p class="note">Amounts agreed per brand</p>
+        </article>
+      ))}
+    </div>
+    <p class="note" style="margin-top:24px"><a href={`${base}for-brands`}>See the full partnership model →</a></p>
+  </div>
+</section>
+
+<section class="sec bg-soft" aria-labelledby="qual-h">
+  <div class="wrap">
+    <div class="split split-r">
+      <div class="stack" style="gap:20px">
+        <Icon name="shield" size={88} />
+        <span class="eyebrow">Our qualification promise</span>
+        <h2 id="qual-h">Only qualified candidates reach your brand.</h2>
+        <p class="lead">Before any introduction, we check six things on a call. Candidates who don't meet your criteria don't move forward.</p>
+        <p class="note">Qualified means checked against your criteria. It is not a promise of sales performance.</p>
+      </div>
+      <div class="grid g2" style="gap:16px">
+        <div class="card crit">
+          <div class="crit-top"><span class="tick"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#0B1B43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><h3>Investment capacity</h3></div>
+          <p>Covers stock purchase, security deposit, working capital.</p>
+        </div>
+        <div class="card crit">
+          <div class="crit-top"><span class="tick"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#0B1B43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><h3>Source of funds</h3></div>
+          <p>Own funds or financing; ready to commit.</p>
+        </div>
+        <div class="card crit">
+          <div class="crit-top"><span class="tick"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#0B1B43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><h3>Location and space</h3></div>
+          <p>City, warehouse access, territory-criteria fit.</p>
+        </div>
+        <div class="card crit">
+          <div class="crit-top"><span class="tick"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#0B1B43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><h3>Operating intent</h3></div>
+          <p>Owner-operated or team-run distribution.</p>
+        </div>
+        <div class="card crit">
+          <div class="crit-top"><span class="tick"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#0B1B43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><h3>Business background</h3></div>
+          <p>Relevant trading or business experience.</p>
+        </div>
+        <div class="card crit">
+          <div class="crit-top"><span class="tick"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#0B1B43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><h3>Start timeline</h3></div>
+          <p>Can sign and start stocking in your launch window.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta" aria-labelledby="cta-h">
+  <div class="wrap">
+    <div class="cta-in">
+      <h2 id="cta-h">Where brands scale distribution.</h2>
+      <p class="lead">Tell us whether you're a brand or a distributor and we'll call you back.</p>
+      <div class="btn-row">
+        <a class="btn btn-green" href={`${base}contact`}>Talk to us</a>
+        <a class="btn btn-wa" href="https://wa.me/919667395421" target="_blank" rel="noopener noreferrer">Message on WhatsApp</a>
+      </div>
+      <p class="cta-meta">
+        <a href="tel:+919667395421">+91 96673 95421</a>
+        <a href="mailto:distributorvista@growthoriginator.in">distributorvista@growthoriginator.in</a>
+      </p>
+    </div>
+  </div>
+</section>
+
+</Layout>

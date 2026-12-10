@@ -1,0 +1,73 @@
+---
+// A small set of hand-drawn line icons, each wrapped in a tinted circle.
+// Keeps the site's visual motif (icon-in-circle) consistent without
+// depending on any external icon library or raster assets.
+interface Props {
+  name: string;
+  size?: number;
+  tone?: 'pale' | 'navy';
+}
+const { name, size = 64, tone = 'pale' } = Astro.props;
+
+const paths: Record<string, string> = {
+  // magnet / attract
+  target: 'M12 3v4M12 17v4M3 12h4M17 12h4M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z',
+  // phone + check (qualify / call)
+  'phone-check': 'M5 4h4l1.5 4L8 9.5a12 12 0 0 0 6.5 6.5L16 14.5l4 1.5v4a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 3 5.2 2 2 0 0 1 5 4z|M15 6.5l1.8 1.8L21 4.5',
+  // presentation / present
+  presentation: 'M3 4h18M5 4v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V4M9 20l3-4 3 4',
+  // chat bubble / brand conversation
+  chat: 'M4 5h16v10H9l-4 4V5z',
+  // warehouse / site visit
+  warehouse: 'M3 10l9-5 9 5v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-9z|M9 20v-6h6v6',
+  // pen / sign
+  sign: 'M4 20h4L18.5 9.5a2.1 2.1 0 0 0-3-3L5 17v3z|M14 6l4 4',
+  // megaphone / channels
+  megaphone: 'M3 10v4h3l9 5V5l-9 5H3z|M19 9a4 4 0 0 1 0 6',
+  // layers / listing
+  layers: 'M12 3l9 5-9 5-9-5 9-5z|M3 14l9 5 9-5',
+  // map pin
+  pin: 'M12 21s7-6.5 7-11.5A7 7 0 0 0 5 9.5C5 14.5 12 21 12 21z|M12 10.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z',
+  // whatsapp-style call-back / message
+  'message-reply': 'M21 5H3v11h4v4l5-4h9z',
+  // network / partner
+  network: 'M6 6a2 2 0 1 0 0-4 2 2 0 0 0 0 4z|M18 6a2 2 0 1 0 0-4 2 2 0 0 0 0 4z|M12 20a2 2 0 1 0 0-4 2 2 0 0 0 0 4z|M6 6v4a4 4 0 0 0 4 4h0M18 6v4a4 4 0 0 0-4 4h0',
+  // checklist / confirm
+  checklist: 'M9 6h11M9 12h11M9 18h11|M4 6l1 1 2-2|M4 12l1 1 2-2|M4 18l1 1 2-2',
+  // wallet / funds
+  wallet: 'M3 7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7z|M16 12h.01',
+  // calendar / timeline
+  calendar: 'M4 5h16v16H4z|M4 10h16|M8 3v4|M16 3v4',
+  // shield / protection
+  shield: 'M12 3l7 3v5c0 5-3.5 8.5-7 10-3.5-1.5-7-5-7-10V6l7-3z',
+  // chart / dashboard
+  chart: 'M4 20V10|M10 20V4|M16 20v-7|M22 20H2',
+  // handshake / partnership
+  handshake: 'M2 12l5-4 4 2 3-3 6 5-3 3-3-2-4 3-1-1|M13 15l2 2|M16 12l2 2',
+  // document / offer sheet
+  document: 'M6 3h9l4 4v14H6z|M15 3v4h4|M9 12h7|M9 16h7',
+  // map / territory
+  map: 'M9 4l-6 2v14l6-2 6 2 6-2V4l-6 2-6-2z|M9 4v14|M15 6v14',
+  // eye / transparency
+  eye: 'M2 12s4-7 10-7 10 7 10 7-4 7-10 7-10-7-10-7z|M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z',
+  // flag / next steps
+  flag: 'M5 21V4|M5 4h13l-3 4 3 4H5',
+  // users / brand
+  users: 'M8 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6z|M17 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6z|M2 20c0-3 3-5 6-5s6 2 6 5|M13 15c2.5 0 5 2 5 5|M13 15h0',
+};
+
+const d = paths[name] ?? paths.target;
+const segments = d.split('|');
+const stroke = tone === 'navy' ? '#fff' : 'var(--navy)';
+const bg = tone === 'navy' ? 'rgba(255,255,255,.14)' : 'var(--pale)';
+const iconSize = Math.round(size * 0.46);
+---
+<span class="icon-circle" style={`width:${size}px;height:${size}px;background:${bg}`} aria-hidden="true">
+  <svg viewBox="0 0 24 24" width={iconSize} height={iconSize} fill="none" stroke={stroke} stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    {segments.map((seg) => <path d={seg} />)}
+  </svg>
+</span>
+
+<style>
+  .icon-circle { display:inline-flex; align-items:center; justify-content:center; border-radius:50%; flex:none; }
+</style>

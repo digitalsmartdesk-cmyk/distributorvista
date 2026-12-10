@@ -1,0 +1,72 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Icon from '../components/Icon.astro';
+const base = import.meta.env.BASE_URL;
+---
+<Layout
+  title="Contact Distributor Vista | Distributor Development India"
+  description="Talk to our team about your brand's distributor network, or about becoming a distributor. Message us on WhatsApp and we will reply directly."
+  currentPage="contact"
+>
+
+<section class="hero hero-sub on-dark" aria-labelledby="h1">
+  <div class="wrap">
+    <div class="hero-in">
+      <span class="eyebrow">Contact us</span>
+      <h1 id="h1">We'd love to hear from you.</h1>
+      <p class="lead">Message us on WhatsApp and our team will reply directly — no forms to fill in.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="contact-h">
+  <div class="wrap">
+    <h2 id="contact-h" class="sr">Contact</h2>
+    <div class="contact-center">
+      <div class="card contact-det-card">
+        <h2 style="font-size:24px;margin-bottom:10px">Message us on WhatsApp</h2>
+        <p style="margin-bottom:22px">Tell us whether you're a brand or a distributor, and our team will take it from there.</p>
+        <a class="btn btn-wa btn-block" href="https://wa.me/919667395421" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" style="margin-right:8px">
+            <path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/>
+            <path d="M9 8c-.4 3.4 3.6 7.4 7 7l1-1.6-2.2-1.2-1 .9c-1-.4-2-1.4-2.4-2.4l.9-1L10.2 7z" fill="#fff"/>
+          </svg>
+          WhatsApp +91 96673 95421
+        </a>
+        <p class="note" style="margin-top:18px">Prefer a call or email? <a class="tlink" href="tel:+919667395421">+91 96673 95421</a> &middot; <a class="tlink" href="mailto:distributorvista@growthoriginator.in" style="white-space:normal;word-break:break-word">distributorvista@growthoriginator.in</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec bg-pale" aria-labelledby="offices-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Our offices</span>
+      <h2 id="offices-h">We operate across India.</h2>
+    </div>
+    <div class="grid g3">
+      <div class="card office">
+        <Icon name="pin" size={40} />
+        <div><h3>Ithum</h3><p>Sector 62, Noida</p></div>
+      </div>
+      <div class="card office">
+        <Icon name="pin" size={40} />
+        <div><h3>Cinnabar Hills</h3><p>Bengaluru</p></div>
+      </div>
+      <div class="card office">
+        <Icon name="pin" size={40} />
+        <div><h3>Raheja Platinum</h3><p>Mumbai</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .contact-center { display:flex; justify-content:center; }
+  .contact-det-card { padding:40px; max-width:480px; width:100%; text-align:center; }
+  .tlink { color:inherit; border-bottom:1px solid #ccc; }
+  .tlink:hover { border-color:var(--green,#2F9E27); }
+</style>
+
+</Layout>
