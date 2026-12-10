@@ -18,7 +18,7 @@ const jsonLd = {
   '@type': 'Organization',
   name: 'Distributor Vista',
   url: Astro.site?.toString(),
-  logo: new URL(`${base}assets/logo_on_light.webp`, Astro.site).toString(),
+  logo: new URL(`${base}assets/logo_badge.webp`, Astro.site).toString(),
   description: 'Distributor and dealer development: we find, qualify and close distributors on behalf of brands, and help distributors find the right brand to partner with.',
   email: 'distributor.vista@growthoriginator.in',
   telephone: '+91-96673-95421',
@@ -50,7 +50,7 @@ const jsonLd = {
   <link rel="icon" type="image/png" sizes="32x32" href={`${base}favicon-32x32.png`}>
   <link rel="icon" type="image/png" sizes="16x16" href={`${base}favicon-16x16.png`}>
   <link rel="apple-touch-icon" href={`${base}apple-touch-icon.png`}>
-  <meta name="theme-color" content="#0B1B43">
+  <meta name="theme-color" content="#011B43">
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Distributor Vista">
@@ -91,7 +91,7 @@ const jsonLd = {
   <div class="wrap">
     <div class="nav-in">
       <a class="nav-logo" href={base} aria-label="Distributor Vista home">
-        <img src={`${base}assets/logo_on_dark.webp`} alt="Distributor Vista" width="168" height="56">
+        <img src={`${base}assets/logo_horizontal.webp`} alt="Distributor Vista" width="144" height="48">
       </a>
       <nav class="nav-links" aria-label="Main">
         <a href={base} aria-current={currentPage === 'home' ? 'page' : undefined}>Home</a>
@@ -128,7 +128,7 @@ const jsonLd = {
   <div class="wrap">
     <div class="foot-grid">
       <div class="stack">
-        <img src={`${base}assets/logo_on_dark.webp`} alt="Distributor Vista" width="180" height="60" loading="lazy">
+        <img src={`${base}assets/logo_badge.webp`} alt="Distributor Vista" width="88" height="88" loading="lazy">
         <p>Distributor and dealer development. We find, qualify and close distributors for brands, and help distributors find the right brand to partner with.</p>
       </div>
       <div>
